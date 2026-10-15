@@ -1,1 +1,1 @@
-<a href="https://www.bing.com/images/search?q=Wiki+Technology+Icon&FORM=IRTRRL">Hola Mundo</a>
+<img src="https://images.unsplash.com/photo-1534447677768-be436bb09401" alt="Hermoso paisaje montañoso al atardecer">
